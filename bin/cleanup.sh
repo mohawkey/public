@@ -44,5 +44,5 @@ if [ "$(id -u)" != "0" ]; then
    exit 1
 fi
 
-run_task "Cleanup Package list" apt autoremove
+run_task "Cleanup Package list" apt autoremove -y
 run_task "Cleanup Snap" cleanup_snap
