@@ -29,5 +29,7 @@ alias nano='nano --tabsize=4'
 # PS1
 # --------------------------------------------------------------------------------
 
+export TERM=xterm-256color
+
 export PS1="┌──[$(whoami)@$(hostname)]-[\[\w\]]
 └─ \$ "
